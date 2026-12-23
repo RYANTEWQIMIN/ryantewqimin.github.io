@@ -14,6 +14,10 @@
     .container{width:min(1240px,calc(100% - 112px));margin-inline:auto}.header{height:112px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;gap:12px;align-items:center}.brand-mark{width:43px;height:49px;display:grid;place-items:center;border:2px solid var(--blue);border-radius:22px 22px 4px 4px;font:italic bold 32px Georgia,serif;color:var(--blue)}.brand-name{display:block;font:italic 25px Georgia,serif;line-height:1.2}.brand-sub{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;line-height:1.5}.nav{display:flex;align-items:center;gap:32px;font-size:14px}.nav a{padding:10px 0}.nav a:hover{color:var(--blue)}.nav .active{color:var(--blue);border-bottom:1px solid var(--blue)}.nav-note{font:italic 17px Georgia,serif;padding-left:26px;border-left:1px solid var(--line);color:var(--muted)}
     .hero{min-height:690px;display:grid;grid-template-columns:1.17fr 1fr;align-items:center;gap:38px;padding-block:74px 82px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.13em;color:var(--blue);display:flex;align-items:center;gap:12px;margin:0 0 24px}.eyebrow:before{content:'';height:1px;width:27px;background:currentColor}.hero h1{font-family:Manrope,sans-serif;font-size:clamp(4rem,6.5vw,6.1rem);font-weight:800;letter-spacing:-.065em;line-height:1.08;margin:0}.hero h1 span{display:block}.hero h1 .accent{color:var(--blue)}.welcome{font-size:20px;line-height:1.65;color:var(--muted);max-width:490px;margin:27px 0 29px}.welcome strong{font-weight:500;color:var(--ink)}.journey-button{display:inline-flex;align-items:center;justify-content:center;padding:18px 28px;min-height:58px;border-radius:7px;color:#fff;background:var(--blue);font-weight:600;box-shadow:0 4px 0 #1734ac;transition:transform .2s,box-shadow .2s,background .2s}.journey-button:hover{background:#163ac7;transform:translateY(-2px);box-shadow:0 6px 0 #1734ac}.little-note{margin:18px 0 0;font-size:13px;color:var(--muted)}
     .little-note.hero-email{margin-top:8px;font-size:14px;line-height:1.6}
+    .hero-linkedin{display:inline-flex;align-items:center;gap:6px;max-width:100%;margin-top:5px;min-height:26px;font-size:14px;line-height:1.6;color:var(--blue);text-underline-offset:3px}
+    .hero-linkedin img{flex:none;border-radius:3px}
+    .hero-linkedin span{overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:#bccafa}
+    .hero-linkedin:hover span,.hero-linkedin:focus-visible span{text-decoration-color:currentColor}
     .portrait-area{position:relative;isolation:isolate;justify-self:center;width:min(100%,390px);margin:4px 0 0;padding:20px 16px 22px}.portrait-area:before{content:'';position:absolute;inset:50px 1px 5px 30px;z-index:-1;background:#c8d6ff;border-radius:6px;transform:rotate(5deg)}.portrait-frame{background:#fff;padding:16px 16px 0;border:1px solid var(--line);box-shadow:0 15px 40px #23396812;transform:rotate(-4deg);border-radius:3px}.portrait-image{aspect-ratio:3/4;background:var(--paper);overflow:hidden;border-radius:1px}.portrait-image img{display:block;width:100%;height:100%;object-fit:contain}.caption{min-height:73px;display:flex;align-items:center;justify-content:center;padding-block:10px;color:var(--ink)}.caption-name{font-size:clamp(16px,2vw,22px);line-height:1.2;letter-spacing:0;white-space:nowrap}
     .entrance-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:23px 0;font-size:12px;letter-spacing:.075em;font-weight:500}.entrance-strip .museum-note{font:italic 18px Georgia,serif;letter-spacing:0;color:var(--muted)}.ticket{display:flex;align-items:center;gap:12px}.ticket-icon{font-size:22px;color:var(--blue)}
     .about{padding-block:105px 110px;display:grid;grid-template-columns:.65fr 1fr;gap:65px;align-items:start}.section-number{font:italic 52px Georgia,serif;letter-spacing:-.08em;color:var(--blue);margin:0 0 20px}.about h2{font-family:Manrope,sans-serif;font-size:42px;line-height:1.2;letter-spacing:-.045em;margin:0}.about-copy{padding-top:12px}.about-lead{font:32px/1.45 Georgia,serif;margin:0 0 19px;max-width:640px}.about-copy>p:not(.about-lead){font-size:18px;line-height:1.75;color:var(--muted);margin:0;max-width:610px}.education{display:flex;align-items:center;gap:14px;margin-top:28px;font-size:14px;color:var(--blue)}.education svg{width:26px;height:26px;flex-shrink:0}.education strong{display:block;font-weight:600;line-height:1.6}.education span{font-size:13px;color:var(--muted)}.footer{border-top:1px solid var(--line);padding:28px 0 31px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted)}.footer a:hover{color:var(--blue)}
@@ -75,6 +79,7 @@
     .skill-proficiency{margin:8px 0 0;font-size:15px;line-height:1.65;color:var(--muted)}
     .skill-image{display:block;width:96px;max-width:100%;height:80px;object-fit:contain;justify-self:end}
     @media(max-width:580px){.skills-content{gap:28px;margin-top:31px}.skill-card{grid-template-columns:minmax(0,1fr)64px;gap:12px;min-height:100px;padding:16px}.skill-card h3{font-size:17px}.skill-image{width:64px;height:64px}}
+    .skill-wordmark{height:auto;aspect-ratio:1.6;object-fit:cover}
     .education-card{border:1px solid var(--line);border-radius:7px;background:#fff;transition:border-color .2s}
     .education-card:hover,.education-card[open]{border-color:#b7c4f5}
     .education-card summary{display:block;padding:24px;list-style:none;cursor:pointer;border-radius:7px}
@@ -111,6 +116,9 @@
     .engineering-projects-content{margin-top:30px}
     .engineering-projects-content .education-list{grid-template-columns:minmax(0,1fr);margin-top:20px}
     .project-language-note{flex:1 1 260px;margin:0;font-size:14px;line-height:1.6;color:var(--muted)}
+    .project-video{margin:22px 0;min-width:0}
+    .project-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#071524;border-radius:6px}
+    .project-video figcaption{margin-top:10px;font-size:14px;line-height:1.6;color:var(--muted)}
     .project-gallery{margin-top:28px;min-width:0}
     .gallery-stage{position:relative;min-width:0}
     .gallery-image-button{position:relative;display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:6px;background:var(--paper);cursor:zoom-in;overflow:hidden}
@@ -159,12 +167,43 @@
           <details class="education-card">
             <summary>
               <span class="education-info">
+                <strong class="education-school-name">CFD Simulation of Airflow Around a Hand Fan</strong>
+                <span class="education-period">Dec 2026</span>
+              </span>
+              <span class="education-toggle"><span class="expand-label">View simulation and description</span><span class="collapse-label">Collapse description</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+            </summary>
+            <div class="education-description">
+              <p>Back when I was studying in Malaysia, I often used a book as a hand fan on hot days. I always wondered how moving a book up and down could send a breeze towards my face.</p>
+              <p>To find out, I modelled a hand fan with a radius of 150 mm and a thickness of 2 mm in SolidWorks. I then ran a 3D CFD simulation in Simcenter STAR-CCM+ using the SST k–ω turbulence model and approximately 615,000 cells. I set the fan to swing back and forth at 2 Hz with an amplitude of ±30° in initially still air.</p>
+              <figure class="project-video">
+    <video controls playsinline preload="none" width="1920" height="1080" poster="/assets/hand-fan-airflow-6257f520f699.jpg" aria-label="Air speed and direction around the oscillating hand fan">
+      <source src="/assets/hand-fan-airflow-d0181a70cf03.mp4" type="video/mp4">
+      <a href="/assets/hand-fan-airflow-d0181a70cf03.mp4">Watch the hand fan simulation (MP4)</a>
+    </video>
+    <figcaption>The arrows show the direction of airflow. The colours show air speed in metres per second.</figcaption>
+  </figure>
+              <p>What caught my attention was how the air kept moving forward even as the fan changed direction. On each stroke, the air near the tip rolled up into a vortex. The vortices shed on the upstroke and downstroke spun in opposite directions, helping to push the air between them forward. After all these years, I could finally see part of what made that book work as a fan!</p>
+              
+            </div>
+          </details>
+          <div class="project-tools"><p class="project-tools-label">Tools used</p><ul class="project-tools-list"><li>SolidWorks</li><li>STAR-CCM+</li></ul></div>
+          
+        </article>
+        <article class="project-module">
+          <details class="education-card">
+            <summary>
+              <span class="education-info">
                 <strong class="education-school-name">CUADC Cargo Aircraft Conceptual Design &amp; CAD Modelling</strong>
                 <span class="education-period">Jun 2026 – Aug 2026</span>
               </span>
               <span class="education-toggle"><span class="expand-label">Explore more</span><span class="collapse-label">Collapse description</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
             </summary>
-            <div class="education-description"><p>I helped prepare Peking University’s team for its planned return to the China Undergraduate Aircraft Design Innovation Competition (CUADC) after six years away, focusing on the Timed Cargo Transport category. I evaluated low-speed airfoils using XFOIL and ANSYS Fluent, compared wing planforms, and selected a wing configuration and incidence angle based on aerodynamic efficiency and lift requirements at the estimated fully loaded weight. Using SolidWorks, I also modeled the fuselage and designed its ribs to maximize cargo space. Comparing the two simulation tools revealed differences in predicted lift, pitching moment, and drag coefficients, reinforcing the importance of experimental validation. Although our team did not enter the competition, the project strengthened my skills in aerodynamic analysis, CAD modeling, and teamwork, while teaching me to connect numerical results with practical design requirements.</p><section class="project-gallery" data-project-gallery data-gallery-viewer="cuadc-gallery-viewer" aria-label="CUADC aircraft design and analysis photo gallery">
+            <div class="education-description">
+              <p>I helped prepare Peking University’s team for its planned return to the China Undergraduate Aircraft Design Innovation Competition (CUADC) after six years away, focusing on the Timed Cargo Transport category. I evaluated low-speed airfoils using XFOIL and ANSYS Fluent, compared wing planforms, and selected a wing configuration and incidence angle based on aerodynamic efficiency and lift requirements at the estimated fully loaded weight. Using SolidWorks, I also modeled the fuselage and designed its ribs to maximize cargo space. Comparing the two simulation tools revealed differences in predicted lift, pitching moment, and drag coefficients, reinforcing the importance of experimental validation. Although our team did not enter the competition, the project strengthened my skills in aerodynamic analysis, CAD modeling, and teamwork, while teaching me to connect numerical results with practical design requirements.</p>
+              
+              
+              
+              <section class="project-gallery" data-project-gallery data-gallery-viewer="cuadc-gallery-viewer" aria-label="CUADC aircraft design and analysis photo gallery">
       <div class="gallery-stage">
         <button class="gallery-image-button" type="button" data-gallery-enlarge aria-haspopup="dialog" aria-controls="cuadc-gallery-viewer" aria-label="Enlarge Normalized geometry of the Wortmann FX63-137 airfoil">
           <img class="gallery-main-image" src="/assets/cuadc-analysis-01-91116cd89d12.png" alt="Normalized geometry of the Wortmann FX63-137 airfoil" width="824" height="624" loading="lazy" data-gallery-image>
@@ -209,7 +248,8 @@
           <img src="/assets/cuadc-cad-06-248ae264c31f.png" alt="CUADC aircraft CAD model: tail assembly detail" width="1136" height="801" loading="lazy">
         </button>
       </div>
-    </section></div>
+    </section>
+            </div>
           </details>
           <div class="project-tools"><p class="project-tools-label">Tools used</p><ul class="project-tools-list"><li>XFOIL</li><li>ANSYS Fluent</li><li>SolidWorks</li></ul></div>
           <div class="project-report">
@@ -226,7 +266,12 @@
               </span>
               <span class="education-toggle"><span class="expand-label">Explore more</span><span class="collapse-label">Collapse description</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
             </summary>
-            <div class="education-description"><p>For this project, I developed a Python-based numerical program utilizing the panel method to calculate the aerodynamic coefficients of an airfoil. I designed and implemented computational procedures to discretize the airfoil geometry into distinct panels, allowing the program to estimate flow characteristics and evaluate critical parameters like the lift coefficient and pressure distribution. Building this tool from scratch bridged theoretical concepts with practical application, significantly strengthening my proficiency in aerodynamic theory, numerical methods, and Python engineering computation.</p><section class="project-gallery" data-project-gallery data-gallery-viewer="airfoil-gallery-viewer" aria-label="Numerical Calculation of Airfoil photo gallery">
+            <div class="education-description">
+              <p>For this project, I developed a Python-based numerical program utilizing the panel method to calculate the aerodynamic coefficients of an airfoil. I designed and implemented computational procedures to discretize the airfoil geometry into distinct panels, allowing the program to estimate flow characteristics and evaluate critical parameters like the lift coefficient and pressure distribution. Building this tool from scratch bridged theoretical concepts with practical application, significantly strengthening my proficiency in aerodynamic theory, numerical methods, and Python engineering computation.</p>
+              
+              
+              
+              <section class="project-gallery" data-project-gallery data-gallery-viewer="airfoil-gallery-viewer" aria-label="Numerical Calculation of Airfoil photo gallery">
       <div class="gallery-stage">
         <button class="gallery-image-button" type="button" data-gallery-enlarge aria-haspopup="dialog" aria-controls="airfoil-gallery-viewer" aria-label="Enlarge Airfoil panel diagram showing control points and a surface normal">
           <img class="gallery-main-image" src="/assets/airfoil-analysis-01-443b74592465.png" alt="Airfoil panel diagram showing control points and a surface normal" width="1130" height="456" loading="lazy" data-gallery-image>
@@ -247,7 +292,8 @@
           <img src="/assets/airfoil-analysis-03-cba4bb14f2d4.png" alt="NACA 4412 results with an annotated lift-curve slope" width="1168" height="324" loading="lazy">
         </button>
       </div>
-    </section></div>
+    </section>
+            </div>
           </details>
           <div class="project-tools"><p class="project-tools-label">Tools used</p><ul class="project-tools-list"><li>Python</li></ul></div>
           <div class="project-report">
@@ -264,7 +310,12 @@
               </span>
               <span class="education-toggle"><span class="expand-label">Explore more</span><span class="collapse-label">Collapse description</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
             </summary>
-            <div class="education-description"><p>As a core member of a four-person team developing this project, I led both the embedded systems programming and structural hardware design. I engineered a complete environmental monitoring module using an ESP32 microcontroller programmed with MicroPython, which collected data from multiple sensors (temperature, humidity, flame, human presence, light, and air quality) and transmitted it to a custom, real-time web dashboard via Wi-Fi. Simultaneously, I designed the leader drone's fuselage in SolidWorks and validated its structural integrity through ANSYS finite element analysis. After physical assembly and initial flight testing revealed stability issues due to structural asymmetry, I successfully redesigned the fuselage into a fully symmetrical model and optimized the overall system payload distribution by relocating the ESP32 module to the main drone.</p><section class="project-gallery" data-project-gallery data-gallery-viewer="esp32-drone-gallery-viewer" aria-label="ESP32 Environmental Monitoring Drone photo gallery">
+            <div class="education-description">
+              <p>As a core member of a four-person team developing this project, I led both the embedded systems programming and structural hardware design. I engineered a complete environmental monitoring module using an ESP32 microcontroller programmed with MicroPython, which collected data from multiple sensors (temperature, humidity, flame, human presence, light, and air quality) and transmitted it to a custom, real-time web dashboard via Wi-Fi. Simultaneously, I designed the leader drone's fuselage in SolidWorks and validated its structural integrity through ANSYS finite element analysis. After physical assembly and initial flight testing revealed stability issues due to structural asymmetry, I successfully redesigned the fuselage into a fully symmetrical model and optimized the overall system payload distribution by relocating the ESP32 module to the main drone.</p>
+              
+              
+              
+              <section class="project-gallery" data-project-gallery data-gallery-viewer="esp32-drone-gallery-viewer" aria-label="ESP32 Environmental Monitoring Drone photo gallery">
       <div class="gallery-stage">
         <button class="gallery-image-button" type="button" data-gallery-enlarge aria-haspopup="dialog" aria-controls="esp32-drone-gallery-viewer" aria-label="Enlarge ESP32 drone prototype with white frame, sensors, and illuminated electronics">
           <img class="gallery-main-image" src="/assets/esp32-drone-01-7e9e855a73b1.jpg" alt="ESP32 drone prototype with white frame, sensors, and illuminated electronics" width="605" height="614" loading="lazy" data-gallery-image>
@@ -300,7 +351,8 @@
           <img src="/assets/esp32-drone-08-4dfbaa2d3e92.gif" alt="Indoor drone test area enclosed by safety netting" width="576" height="1024" loading="lazy">
         </button>
       </div>
-    </section></div>
+    </section>
+            </div>
           </details>
           <div class="project-tools"><p class="project-tools-label">Tools used</p><ul class="project-tools-list"><li>MicroPython</li><li>Hardware Assembly</li><li>Electronic Module Integration</li><li>Bambu Studio 3D Printing</li><li>Static Structural Analysis</li></ul></div>
           <div class="project-report">
@@ -317,7 +369,12 @@
               </span>
               <span class="education-toggle"><span class="expand-label">Explore more</span><span class="collapse-label">Collapse description</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
             </summary>
-            <div class="education-description"><p>In a four-person team, I helped design and prototype a scaled ground-based clamping structure inspired by the &quot;chopstick&quot; mechanisms used in reusable rocket recovery systems. Using a 500 ml water bottle to simulate the dynamic rocket load, we successfully built and evaluated a functional physical prototype. I took ownership of the mechanical design phase, developing the complete 3D CAD model in SolidWorks and conducting extensive stress-strain analyses using Ansys Workbench. Simulating these forces allowed us to mathematically validate the structure's load-bearing capabilities and optimize the geometry before committing to 3D printing and physical testing.</p><section class="project-gallery" data-project-gallery data-gallery-viewer="rocket-clamping-gallery-viewer" aria-label="Reusable Rocket Ground Clamping Structure Design And Testing photo gallery">
+            <div class="education-description">
+              <p>In a four-person team, I helped design and prototype a scaled ground-based clamping structure inspired by the &quot;chopstick&quot; mechanisms used in reusable rocket recovery systems. Using a 500 ml water bottle to simulate the dynamic rocket load, we successfully built and evaluated a functional physical prototype. I took ownership of the mechanical design phase, developing the complete 3D CAD model in SolidWorks and conducting extensive stress-strain analyses using Ansys Workbench. Simulating these forces allowed us to mathematically validate the structure's load-bearing capabilities and optimize the geometry before committing to 3D printing and physical testing.</p>
+              
+              
+              
+              <section class="project-gallery" data-project-gallery data-gallery-viewer="rocket-clamping-gallery-viewer" aria-label="Reusable Rocket Ground Clamping Structure Design And Testing photo gallery">
       <div class="gallery-stage">
         <button class="gallery-image-button" type="button" data-gallery-enlarge aria-haspopup="dialog" aria-controls="rocket-clamping-gallery-viewer" aria-label="Enlarge First and second CAD versions of the rocket ground clamping structure">
           <img class="gallery-main-image" src="/assets/rocket-clamping-01-7df3b578741b.png" alt="First and second CAD versions of the rocket ground clamping structure" width="1200" height="564" loading="lazy" data-gallery-image>
@@ -344,7 +401,8 @@
           <img src="/assets/rocket-clamping-05-3f18f7d5949a.png" alt="Two photographs of people standing on the clamping structure during load testing" width="960" height="1450" loading="lazy">
         </button>
       </div>
-    </section></div>
+    </section>
+            </div>
           </details>
           <div class="project-tools"><p class="project-tools-label">Tools used</p><ul class="project-tools-list"><li>SolidWorks</li><li>Static Structural Analysis</li></ul></div>
           <div class="project-report">
@@ -361,7 +419,12 @@
               </span>
               <span class="education-toggle"><span class="expand-label">Explore more</span><span class="collapse-label">Collapse description</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
             </summary>
-            <div class="education-description"><p>For this project, I conceptualized and engineered a fully featured smart bicycle model using FreeCAD. I designed the complete mechanical assembly from scratch, including the frame, wheels, brake discs, pedals, and a complex shaft-drive transmission system. Beyond the mechanical design, I proposed and integrated next-generation smart features, such as a &quot;BikePlay&quot; entertainment system, kinetic energy recovery braking, Type-C charging, and real-time riding data visualization. Bringing this concept to life required extensive use of advanced FreeCAD modeling tools—including Additive Loft, Polar Pattern, and Slice Apart—which ultimately strengthened my proficiency in mechanical design, CAD modeling, and product visualization.</p><section class="project-gallery" data-project-gallery data-gallery-viewer="smart-bike-gallery-viewer" aria-label="Smart bicycle model photo gallery">
+            <div class="education-description">
+              <p>For this project, I conceptualized and engineered a fully featured smart bicycle model using FreeCAD. I designed the complete mechanical assembly from scratch, including the frame, wheels, brake discs, pedals, and a complex shaft-drive transmission system. Beyond the mechanical design, I proposed and integrated next-generation smart features, such as a &quot;BikePlay&quot; entertainment system, kinetic energy recovery braking, Type-C charging, and real-time riding data visualization. Bringing this concept to life required extensive use of advanced FreeCAD modeling tools—including Additive Loft, Polar Pattern, and Slice Apart—which ultimately strengthened my proficiency in mechanical design, CAD modeling, and product visualization.</p>
+              
+              
+              
+              <section class="project-gallery" data-project-gallery data-gallery-viewer="smart-bike-gallery-viewer" aria-label="Smart bicycle model photo gallery">
       <div class="gallery-stage">
         <button class="gallery-image-button" type="button" data-gallery-enlarge aria-haspopup="dialog" aria-controls="smart-bike-gallery-viewer" aria-label="Enlarge Smart bicycle FreeCAD model: front view">
           <img class="gallery-main-image" src="/assets/smart-bike-01-93fda88c7cbd.png" alt="Smart bicycle FreeCAD model: front view" width="864" height="966" loading="lazy" data-gallery-image>
@@ -391,7 +454,8 @@
           <img src="/assets/smart-bike-06-565c6df64c61.png" alt="Smart bicycle FreeCAD model: frame, pedals, and transmission detail" width="2260" height="1550" loading="lazy">
         </button>
       </div>
-    </section></div>
+    </section>
+            </div>
           </details>
           <div class="project-tools"><p class="project-tools-label">Tools used</p><ul class="project-tools-list"><li>FreeCAD</li></ul></div>
           
@@ -416,7 +480,7 @@
         
       </nav>
     </main>
-    <footer class="footer chapter-footer"><span>© 2026 Ryan’s Personal Museum</span><span class="last-updated">Last updated: <time datetime="2026-11-11">11 November 2026</time></span></footer>
+    <footer class="footer chapter-footer"><span>© 2026 Ryan’s Personal Museum</span><span class="last-updated">Last updated: <time datetime="2026-12-23">23 December 2026</time></span></footer>
   </div>
   <dialog class="gallery-viewer" id="cuadc-gallery-viewer" aria-labelledby="cuadc-gallery-viewer-title">
       <div class="gallery-viewer-header"><h2 id="cuadc-gallery-viewer-title">CUADC aircraft design and analysis</h2><button class="gallery-close" type="button" data-gallery-close aria-label="Close enlarged photo" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
@@ -460,6 +524,10 @@
       <div class="gallery-caption"><span class="gallery-position" data-viewer-position aria-live="polite" aria-atomic="true"></span></div>
     </dialog><script>
   (() => {
+    document.querySelectorAll('.project-video video').forEach(video => {
+      const card = video.closest('details');
+      card.addEventListener('toggle', () => { if (!card.open) video.pause(); });
+    });
     document.querySelectorAll('[data-project-gallery]').forEach(gallery => {
       const viewer = document.getElementById(gallery.dataset.galleryViewer);
       if (!viewer) return;
